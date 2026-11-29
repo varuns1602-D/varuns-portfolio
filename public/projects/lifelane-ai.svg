@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="20" fill="#120e16" />
+  <rect x="16" y="16" width="568" height="368" rx="14" stroke="#323133" stroke-width="2" />
+  <circle cx="44" cy="42" r="6" fill="#cf0000" opacity="0.7" />
+  <circle cx="64" cy="42" r="6" fill="#9f55ff" opacity="0.7" />
+  <circle cx="84" cy="42" r="6" fill="#00ac56" opacity="0.7" />
+  <line x1="16" y1="64" x2="584" y2="64" stroke="#323133" stroke-width="1.5" />
+  <rect x="44" y="96" width="512" height="140" rx="14" fill="#1a171e" stroke="#cf0000" stroke-opacity="0.45" />
+  <circle cx="110" cy="166" r="32" fill="#cf0000" opacity="0.25" stroke="#cf0000" stroke-width="2" />
+  <rect x="164" y="136" width="240" height="20" rx="6" fill="#242225" />
+  <rect x="164" y="172" width="320" height="14" rx="5" fill="#1e1b20" />
+  <rect x="44" y="256" width="244" height="56" rx="12" fill="#1a171e" stroke="#323133" />
+  <rect x="312" y="256" width="244" height="56" rx="12" fill="#1a171e" stroke="#323133" />
+  <text x="300" y="352" text-anchor="middle" fill="#8a8a8a" font-family="monospace" font-size="14">
+    LifeLane AI — Screenshot Placeholder
+  </text>
+</svg>

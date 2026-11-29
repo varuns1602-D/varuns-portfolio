@@ -1,24 +1,27 @@
 export const METADATA = {
-  author: "Shubh Porwal",
-  title: "Portfolio | Shubh Porwal",
+  author: "Varun S",
+  title: "Portfolio | Varun S",
   description:
-    "Shubh Porwal is a passionate Product Engineer, dedicated to crafting aesthetic and modern apps that captivate and engage users.",
-  siteUrl: "https://www.shubhporwal.me/",
-  twitterHandle: "@shubhporwal24",
+    "Varun S is a Software Developer and AI/ML Enthusiast based in Bengaluru, India.",
+  siteUrl: "",
+  twitterHandle: "",
   keywords: [
-    "Shubh Porwal",
-    "Product Engineer",
-    "Frontend Engineer",
-    "React Native Engineer",
-    "Software Engineer",
+    "Varun S",
+    "Software Developer",
+    "AI/ML Enthusiast",
+    "Bengaluru",
     "Portfolio",
     "Devfolio",
     "Folio",
   ].join(", "),
-  image:
-    "https://res.cloudinary.com/dywdhyojt/image/upload/v1721378510/social-preview.png",
+  image: "",
   language: "English",
   themeColor: "#000000",
+};
+
+export const RESUME = {
+  path: "/resume/Varun-S-Resume.pdf",
+  fileName: "Varun-S-Resume.pdf",
 };
 
 export const MENULINKS = [
@@ -35,8 +38,20 @@ export const MENULINKS = [
     ref: "projects",
   },
   {
-    name: "Work",
-    ref: "work",
+    name: "Research",
+    ref: "research",
+  },
+  {
+    name: "Achievements",
+    ref: "achievements",
+  },
+  {
+    name: "Leadership",
+    ref: "leadership",
+  },
+  {
+    name: "Education",
+    ref: "education",
   },
   {
     name: "Contact",
@@ -45,228 +60,337 @@ export const MENULINKS = [
 ];
 
 export const TYPED_STRINGS = [
-  "A pragmatic Product Engineer",
-  "I build things for the web",
-  "I create aesthetic and modern apps",
+  "Software Developer | AI/ML Enthusiast",
+  "Based in Bengaluru, India",
 ];
 
 export const SOCIAL_LINKS = [
   {
     name: "mail",
-    url: "mailto:shubhporwal73@gmail.com",
+    url: "mailto:varuns1602@gmail.com",
   },
   {
     name: "linkedin",
-    url: "https://www.linkedin.com/in/shubhporwal/",
+    url: "https://linkedin.com/in/varun-s-180a5934b",
   },
   {
     name: "github",
-    url: "https://github.com/shubh73",
-  },
-  {
-    name: "instagram",
-    url: "https://www.instagram.com/shubhii73/",
-  },
-  {
-    name: "twitter",
-    url: "https://x.com/shubhporwal24",
+    url: "https://github.com/varuns1602-D",
   },
 ];
 
-export const SKILLS = {
-  languagesAndTools: [
-    "html",
-    "css",
-    "javascript",
-    "typescript",
-    "sass",
-    "nodejs",
-    "webpack",
-    "vite",
-    "firebase",
-    "figma",
-    "tanstack",
-  ],
-  librariesAndFrameworks: [
-    "expo",
-    "react",
-    "redux",
-    "nextjs",
-    "tailwindcss",
-    "styledcomponents",
-    "antdesign",
-    "chakra-ui",
-  ],
-  databases: ["mysql", "mongodb"],
-  other: ["git", "cursor", "sanity"],
-};
+export const SKILLS = [
+  {
+    category: "Programming Languages",
+    items: [
+      { name: "Java", iconKey: "java" },
+      { name: "Python", iconKey: "python" },
+      { name: "C", iconKey: "c" },
+      { name: "C++", iconKey: "cpp" },
+      { name: "JavaScript", svg: "/skills/javascript.svg" },
+      { name: "SQL", iconKey: "sql" },
+      { name: "Bash/Shell Scripting", iconKey: "terminal" },
+    ],
+  },
+  {
+    category: "Web Development and Frameworks",
+    items: [
+      { name: "React.js", svg: "/skills/react.svg" },
+      { name: "Node.js", svg: "/skills/nodejs.svg" },
+      { name: "Express.js", iconKey: "express" },
+      { name: "Flask", iconKey: "flask" },
+      { name: "Streamlit", iconKey: "streamlit" },
+      { name: "RESTful APIs", iconKey: "api" },
+      { name: "HTML5", svg: "/skills/html.svg" },
+      { name: "CSS3", svg: "/skills/css.svg" },
+    ],
+  },
+  {
+    category: "Artificial Intelligence and Machine Learning",
+    items: [
+      { name: "TensorFlow", iconKey: "tensorflow" },
+      { name: "Keras", iconKey: "keras" },
+      { name: "EfficientNet", iconKey: "neural" },
+      { name: "LSTM", iconKey: "neural" },
+      { name: "XGBoost", iconKey: "ml" },
+      { name: "Scikit-learn", iconKey: "ml" },
+      { name: "NLP", iconKey: "nlp" },
+    ],
+  },
+  {
+    category: "Computer Vision",
+    items: [
+      { name: "OpenCV", iconKey: "opencv" },
+      { name: "MediaPipe", iconKey: "vision" },
+      { name: "Grad-CAM", iconKey: "vision" },
+    ],
+  },
+  {
+    category: "Databases and Cloud",
+    items: [
+      { name: "MySQL", svg: "/skills/mysql.svg" },
+      { name: "MongoDB", svg: "/skills/mongodb.svg" },
+      { name: "Firebase", svg: "/skills/firebase.svg" },
+      { name: "AWS EC2", iconKey: "aws" },
+      { name: "AWS S3", iconKey: "aws" },
+      { name: "Relational Database Design", iconKey: "sql" },
+    ],
+  },
+  {
+    category: "Developer Tools and Methodologies",
+    items: [
+      { name: "Git", svg: "/skills/git.svg" },
+      { name: "GitHub", iconKey: "github" },
+      { name: "Linux", iconKey: "linux" },
+      { name: "Jira", iconKey: "jira" },
+      { name: "Postman", iconKey: "postman" },
+      { name: "VS Code", iconKey: "vscode" },
+      { name: "Agile", iconKey: "workflow" },
+      { name: "SDLC", iconKey: "workflow" },
+      { name: "CI/CD Fundamentals", iconKey: "cicd" },
+    ],
+  },
+];
 
 export const PROJECTS = [
   {
-    name: "NextBoss",
-    imageKey: "nextboss",
-    description: "Get hired through DMs not resumes 🤝",
-    gradient: ["#FF69B4", "#FFB6C1"], // hot pink to light pink (cherry blossom inspired)
-    url: null,
-    tech: ["typescript", "react", "expo", "react-query"],
+    name: "Skin Cancer Detection Using Deep Learning Algorithms",
+    imageKey: "skin-cancer",
+    description:
+      "Multimodal deep learning pipeline fusing EfficientNetV2-S with 14 clinical metadata features across 8 classes, using 5-stage CV preprocessing, 8x TTA, and Grad-CAM via a Flask REST API.",
+    gradient: ["#3B0764", "#7000FF"],
+    githubUrl: "https://github.com/varuns1602-D/skin-cancer-screening",
+    liveUrl: null,
+    researchUrl: "#research",
+    metrics: ["87.3% Accuracy", "0.932 ROC-AUC", "0.847 Macro F1"],
+    tech: [
+      "Python",
+      "TensorFlow",
+      "EfficientNetV2",
+      "Flask",
+      "OpenCV",
+      "Grad-CAM",
+    ],
   },
   {
-    name: "ReadyAI",
-    imageKey: "ready-ai",
-    description: "AI that gets you interview ready 🎯",
-    gradient: ["#F4D03F", "#58D68D"], // warm gold to fresh green
-    url: "https://play.google.com/store/apps/details?id=com.app.readyai",
-    tech: ["typescript", "react"],
+    name: "LifeLane AI – Emergency Response Platform",
+    imageKey: "lifelane-ai",
+    description:
+      "Real-time emergency dispatch platform featuring one-tap SOS alerts, live responder GPS geolocation, automated incident triage, and NLP-driven crisis severity assessment.",
+    gradient: ["#7F1D1D", "#DC2626"],
+    githubUrl: "https://github.com/varuns1602-D/Lifelane-AI",
+    liveUrl: null,
+    metrics: [],
+    tech: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "AWS",
+      "Python",
+      "NLP",
+      "REST APIs",
+    ],
   },
   {
-    name: "Grapevine Round1 AI",
-    imageKey: "round1",
-    description: "Ace your round one in 9 minutes  💼",
-    gradient: ["#5D4037", "#8D6E63"], // dark brown to medium brown
-    url: "https://play.google.com/store/apps/details?id=com.app.gvine",
-    tech: ["typescript", "react", "react-query"],
+    name: "NSE Stock Direction Prediction Engine",
+    imageKey: "nse-stock",
+    description:
+      "Hybrid forecasting engine combining a GA-optimised XGBoost classifier with a 60-day temporal LSTM, reducing 84 technical indicators to 43 features across 100+ NSE tickers in Streamlit.",
+    gradient: ["#064E3B", "#059669"],
+    githubUrl: "https://github.com/varuns1602-D/Stock-prediction-using-LSTM",
+    liveUrl: null,
+    metrics: [],
+    tech: [
+      "Python",
+      "Streamlit",
+      "TensorFlow",
+      "Keras",
+      "XGBoost",
+      "Genetic Algorithms",
+      "LSTM",
+    ],
   },
   {
-    name: "React Native Directory",
-    imageKey: "react-native-directory",
-    description: "Search & filter React Native libraries via Raycast ⌨️",
-    gradient: ["#000000", "#1A1A1A"], // pure black to dark gray
-    url: "https://www.raycast.com/shubh_porwal/react-native-directory",
-    tech: ["typescript", "react", "expo", "raycast"],
+    name: "Eye-Controlled Assistive Communication System",
+    imageKey: "eye-assistive",
+    description:
+      "Hands-free assistive communication system for severe motor or speech impairments using Eye Aspect Ratio blink detection across 468 facial landmarks and offline text-to-speech.",
+    gradient: ["#1E1B4B", "#4F46E5"],
+    githubUrl:
+      "https://github.com/varuns1602-D/eye-controlled-communication-system",
+    liveUrl: null,
+    metrics: ["Sub-50 ms Latency", "30+ FPS Inference"],
+    tech: ["Python", "OpenCV", "MediaPipe Face Mesh", "Pyttsx3"],
   },
   {
-    name: "Buywow",
-    imageKey: "buywow",
-    description: "Official Wow Skin Science app 🌿",
-    gradient: ["#FFD54F", "#FFB300"], // bright golden yellow to deep orange
-    url: "https://play.google.com/store/apps/details?id=co.tapcart.app.id_99G6QNo3nu",
-    tech: ["typescript", "react", "react-query"],
+    name: "Library Management System",
+    imageKey: "library-management",
+    description:
+      "CLI-based library management application in Python supporting student registration, book borrowing, returns, and fine tracking alongside librarian inventory management backed by CSV storage.",
+    gradient: ["#312E81", "#4338CA"],
+    githubUrl: "https://github.com/varuns1602-D/Library-Management-System",
+    liveUrl: null,
+    metrics: [],
+    tech: ["Python", "CSV", "pwinput"],
   },
   {
-    name: "Bot9",
-    imageKey: "bot9",
-    description: "Automate support with AI 🤖",
-    gradient: ["#3F51B5", "#7986CB"], // indigo to medium blue
-    url: "https://bot9.ai/",
-    tech: ["typescript", "react", "nextjs", "tailwindcss"],
+    name: "Online Voting System",
+    imageKey: "online-voting",
+    description:
+      "Biometric voting system in Python using OpenCV Haar Cascade face detection, scikit-learn KNN facial recognition against EPIC IDs, and CSV ballot storage with voice prompts.",
+    gradient: ["#134E4A", "#0F766E"],
+    githubUrl: "https://github.com/varuns1602-D/Online_voting_system",
+    liveUrl: null,
+    metrics: [],
+    tech: [
+      "Python",
+      "OpenCV",
+      "Haar Cascade",
+      "Scikit-learn",
+      "KNN",
+      "NumPy",
+    ],
   },
   {
-    name: "Dukaan",
-    imageKey: "dukaan",
-    description: "Shopify for India 🛍️",
-    gradient: ["#1976D2", "#1565C0"], // material blue to deep blue
-    url: "https://play.google.com/store/apps/details?id=com.dukaan.app",
-    tech: ["typescript", "react", "firebase", "tailwindcss", "react-query"],
-  },
-  {
-    name: "Tesla",
-    imageKey: "tesla",
-    description: "Built with Expo 🏎️",
-    gradient: ["#0F172A", "#1E293B"], // midnight blue to dark slate (electric/tech feel)
-    url: "https://github.com/shubh73/tesla",
-    tech: ["javascript", "expo"],
-  },
-  {
-    name: "Airbnb",
-    imageKey: "airbnb",
-    description: "Built with NextJS + Tailwind CSS 🛏️",
-    gradient: ["#1F2937", "#6B7280"], // dark gray to medium gray
-    url: "https://shubh73-airbnb.vercel.app/",
-    tech: ["javascript", "react", "nextjs", "mapbox", "tailwindcss"],
-  },
-  {
-    name: "Medium",
-    imageKey: "medium",
-    description: "Built with NextJS + Tailwind CSS ✍🏻",
-    gradient: ["#FF9800", "#F57C00"], // warm orange to deep orange
-    url: "https://shubh73-medium.vercel.app/",
-    tech: ["typescript", "react", "nextjs", "tailwindcss", "sanity"],
-  },
-  {
-    name: "Inshorts",
-    imageKey: "inshorts",
-    description: "Voice-enabled news using Alan AI 🎙",
-    gradient: ["#6366F1", "#4F46E5"], // indigo to deep indigo
-    url: "https://shubh73-inshorts.netlify.app/",
-    tech: ["javascript", "react", "chakra-ui", "alan"],
+    name: "Driver Drowsiness Detection System",
+    imageKey: "driver-drowsiness",
+    description:
+      "Real-time driver monitoring system combining MediaPipe Face Mesh Eye and Mouth Aspect Ratio analysis for drowsiness and yawning detection with YOLOv8 mobile phone distraction alerts.",
+    gradient: ["#581C87", "#9333EA"],
+    githubUrl:
+      "https://github.com/varuns1602-D/Driver-Drowsiness-Detection-System",
+    liveUrl: null,
+    metrics: [],
+    tech: ["Python", "OpenCV", "MediaPipe Face Mesh", "YOLOv8", "NumPy"],
   },
 ];
 
-export const WORK_CONTENTS = {
-  GRAPEVINE: [
-    {
-      title: "Grapevine",
-      description:
-        "Grapevine is your anonymous office chat, letting coworkers speak openly, share gossip and connect without filters. Building on that same belief, Round1 AI brings it to hiring using AI-driven interviews to replace guesswork with genuine and meaningful conversations.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Connect anonymously. Share freely.
-        </div>
-      ),
-    },
-    {
-      title: "Pioneering",
-      description:
-        "Hiring was broken — manual, biased, and slow. We launched Round1 AI to fix that: authentic voice interviews, built-in bias checks and real-time insights. Today, it powers thousands of interviews each week, letting teams hire smarter, faster and fairer.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Senior Frontend Engineer
-        </div>
-      ),
-    },
-    {
-      title: "Elevate",
-      description:
-        "The early web app struggled with slow performance and zero retention. I rebuilt it from the ground up with a sleek UI, faster load times and SEO-optimized. Then seeded a rich content layer to spark discovery. The payoff? 6x more impressions and 10x the organic installs all without ads, just momentum.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Frontend Engineer
-        </div>
-      ),
-    },
-  ],
-  DUKAAN: [
-    {
-      title: "Dukaan",
-      description:
-        "Dukaan is a platform that enables businesses to launch their online stores at ease.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Revolutionizing commerce, one click at a time
-        </div>
-      ),
-    },
-    {
-      title: "Transformation",
-      description:
-        "Since 2023, the Dukaan Seller Dashboard struggled with technical issues and a broken user experience due to accumulated technical debt. Leading a team of two junior developers, we migrated the dashboard from CSR to SSR, redesigned the UI, and overhauled the codebase in the process. This resolved the technical debt and vastly improved the user experience, making it Dukaan's largest and most impactful migration.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Senior Frontend Engineer
-        </div>
-      ),
-    },
-    {
-      title: "Evolution",
-      description:
-        "Recognizing the need for improved performance and user engagement, I spearheaded the migration of the Dukaan App from native to React-Native for iOS and Android platforms. This strategic move led to a X% enhancement in app performance and a Y% boost in user engagement, representing a significant milestone in the app's evolution.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Frontend Engineer
-        </div>
-      ),
-    },
-    {
-      title: "Optimization",
-      description:
-        "Leveraging user feedback and analytics, I improved the seller web dashboard design, reducing bounce rates. Simultaneously, I overhauled the build process, slashing bundle size and boosting overall performance.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Frontend Engineer Intern
-        </div>
-      ),
-    },
+export const RESEARCH_PUBLICATIONS = [
+  {
+    id: "ieee-icicke-2026",
+    featured: true,
+    type: "IEEE Conference Publication",
+    title: "Skin Cancer Detection Using Deep Learning Algorithms",
+    publisher: "IEEE",
+    role: "Co-author and Paper Presenter",
+    authors: "H. K. L, V. S, P. K. R, S. S and R. Nihal",
+    venue:
+      "2026 2nd International Conference on Intelligent Computing and Knowledge Extraction (ICICKE)",
+    location: "Bengaluru, India",
+    year: "2026",
+    pages: "1–7",
+    doi: "10.1109/ICICKE70053.2026.11795811",
+    ieeeXploreUrl: "https://ieeexplore.ieee.org/document/11795811",
+    doiUrl: "https://doi.org/10.1109/ICICKE70053.2026.11795811",
+    pdfUrl: null,
+    keywords: [
+      "Skin Cancer Detection",
+      "Deep Learning",
+      "Dermoscopy",
+      "EfficientNetV2",
+      "Domain Shift",
+    ],
+    citation:
+      'H. K. L, V. S, P. K. R, S. S and R. Nihal, "Skin Cancer Detection Using Deep Learning Algorithms," 2026 2nd International Conference on Intelligent Computing and Knowledge Extraction (ICICKE), Bengaluru, India, 2026, pp. 1–7, doi: 10.1109/ICICKE70053.2026.11795811.',
+    certificate: "/research/icicke-certificate.pdf",
+    photos: ["/research/conference-photo.jpg"],
+  },
+  {
+    id: "vesper-2025",
+    featured: false,
+    type: "Journal Publication",
+    title:
+      "Architecting Next-Gen Virtual Personal Assistant: Multimodal Fusion Approach",
+    role: "First Author",
+    venue: "Vesper Journal",
+    volume: "9",
+    issue: "12",
+    issn: "2704-7598",
+    date: "December 2025",
+    keywords: [],
+    certificate: "/research/vesper-certificate.pdf",
+    photos: [],
+  },
+];
+
+export const ACHIEVEMENTS = [
+  {
+    id: "anveshana-2026",
+    title: "Anveshana Project Exhibition",
+    recognition: "First Place Winner",
+    organisation: "R&D Cell, Sri Krishna Institute of Technology",
+    date: "October 2026",
+    description:
+      "Secured first place among 50+ CSE innovations during the Anveshana Project Exhibition for the academic year 2026–27.",
+    accent: "gold",
+    icon: "trophy",
+    certificate: "/achievements/anveshana-certificate.pdf",
+    photos: ["/achievements/anveshana-photo.jpg"],
+  },
+  {
+    id: "build-for-bengaluru-2026",
+    title: "Build for Bengaluru 2026",
+    recognition: "Top 5 Finalist",
+    organisation: null,
+    date: "March 2026",
+    description:
+      "Ranked among the top five finalists out of 120 competing teams in a 24-hour rapid product development hackathon.",
+    accent: "indigo",
+    icon: "medal",
+    certificate: "/achievements/build-for-bengaluru-certificate.pdf",
+    photos: ["/achievements/hackathon-photo.jpg"],
+  },
+];
+
+export const LEADERSHIP_VOLUNTEERING = [
+  {
+    id: "under25-summit-2026",
+    role: "Core Team Student Leader",
+    organisation: "Under25 Summit",
+    event: null,
+    location: "SKIT, Bengaluru",
+    date: "25 March 2026",
+    milestone: "500+ participants",
+    recognition: null,
+    description:
+      "Led sales, online and offline marketing campaigns, event execution, brand coordination, and speaker management.",
+    icon: "users",
+    certificate: "/leadership/under25-crew.jpeg",
+    photos: [],
+  },
+  {
+    id: "icdscnc-2026",
+    role: "Conference Volunteer",
+    organisation: "Sri Krishna Institute of Technology",
+    event:
+      "2nd International Conference on Distributed Systems, Computer Networks and Cybersecurity (ICDSCNC 2026)",
+    location: null,
+    date: "28–29 August 2026",
+    milestone: null,
+    recognition: "Certificate of Appreciation",
+    description: null,
+    icon: "award",
+    certificate: "/leadership/ieee-skit.pdf",
+    photos: [],
+  },
+];
+
+export const EDUCATION = {
+  institution: "Sri Krishna Institute of Technology (SKIT)",
+  university: "Visvesvaraya Technological University (VTU)",
+  degree: "Bachelor of Engineering",
+  branch: "Computer Science and Engineering",
+  duration: "October 2023 – June 2027 (Expected)",
+  location: "Bengaluru, Karnataka, India",
+  coursework: [
+    "Data Structures and Algorithms",
+    "Database Management Systems",
+    "Object-Oriented Programming",
+    "Operating Systems",
+    "Computer Networks",
+    "Software Engineering",
   ],
 };
 
-export const GTAG = "G-5HCTL2TJ5W";
+export const GTAG = "";

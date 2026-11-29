@@ -34,7 +34,7 @@ const About2 = ({ clientHeight }) => {
     <section ref={sectionRef} aria-label="Philosophy" className="w-full relative select-none">
       <div
         className={`${
-          clientHeight > 650 ? "py-80" : "py-72"
+          clientHeight > 650 ? "py-36" : "py-28"
         } section-container`}
       >
         <h2

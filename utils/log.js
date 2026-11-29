@@ -1,6 +1,6 @@
 export const displayFancyLogs = () => {
   console.log(
-    "%c  ____  _           _     _       ____                          _\n / ___|| |__  _   _| |__ | |__   |  _ \\ ___  _ ____      ____ _| |\n \\___ \\| '_ \\| | | | '_ \\| '_ \\  | |_) / _ \\| '__\\ \\ /\\ / / _` | |\n  ___) | | | | |_| | |_) | | | | |  __/ (_) | |   \\ V  V / (_| | |\n |____/|_| |_|\\__,_|_.__/|_| |_| |_|   \\___/|_|    \\_/\\_/ \\__,_|_|\n",
+    "%c __     __                        ____  \n \\ \\   / /_ _ _ __ _   _ _ __    / ___| \n  \\ \\ / / _` | '__| | | | '_ \\   \\___ \\ \n   \\ V / (_| | |  | |_| | | | |   ___) |\n    \\_/ \\__,_|_|   \\__,_|_| |_|  |____/ \n",
     "color: #6b17e8;"
   );
 
@@ -9,9 +9,8 @@ export const displayFancyLogs = () => {
     "color: #6b17e8; padding: 6px;"
   );
 
-  // Easter egg hint
   console.log(
-    "%c 💡 Psst! There's a secret hiding in plain sight. Follow your heart, it might lead to something... interesting.",
-    "color: #6b17e8; font-style: italic; padding: 6px;"
+    "%c Built by Varun S — Bengaluru, India",
+    "color: #9f55ff; font-style: italic; padding: 6px;"
   );
 };

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="20" fill="#120e16" />
+  <rect x="16" y="16" width="568" height="368" rx="14" stroke="#323133" stroke-width="2" />
+  <circle cx="44" cy="42" r="6" fill="#cf0000" opacity="0.7" />
+  <circle cx="64" cy="42" r="6" fill="#9f55ff" opacity="0.7" />
+  <circle cx="84" cy="42" r="6" fill="#00ac56" opacity="0.7" />
+  <line x1="16" y1="64" x2="584" y2="64" stroke="#323133" stroke-width="1.5" />
+  <rect x="44" y="96" width="220" height="220" rx="16" fill="#1a171e" stroke="#9f55ff" stroke-opacity="0.4" />
+  <circle cx="154" cy="206" r="56" stroke="#9f55ff" stroke-width="2.5" stroke-dasharray="6 6" />
+  <rect x="296" y="110" width="244" height="24" rx="6" fill="#242225" />
+  <rect x="296" y="152" width="190" height="16" rx="5" fill="#1e1b20" />
+  <rect x="296" y="184" width="210" height="16" rx="5" fill="#1e1b20" />
+  <rect x="296" y="236" width="110" height="36" rx="8" fill="#7000ff" opacity="0.35" stroke="#9f55ff" />
+  <text x="300" y="352" text-anchor="middle" fill="#8a8a8a" font-family="monospace" font-size="14">
+    Skin Cancer Detection — Screenshot Placeholder
+  </text>
+</svg>

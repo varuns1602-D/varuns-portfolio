@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 import VanillaTilt from "vanilla-tilt";
+import { Icon } from "@/components/Icons";
 import styles from "./ProjectTile.module.scss";
 import { PROJECT_IMAGES } from "../images";
 
@@ -15,7 +16,17 @@ const tiltOptions = {
 const ProjectTile = ({ project, classes, isDesktop }) => {
   const projectCard = useRef(null);
 
-  const { name, imageKey, description, gradient, url, tech } = project;
+  const {
+    name,
+    imageKey,
+    description,
+    gradient,
+    githubUrl,
+    liveUrl,
+    researchUrl,
+    metrics,
+    tech,
+  } = project;
 
   const image = PROJECT_IMAGES[imageKey];
 
@@ -31,11 +42,8 @@ const ProjectTile = ({ project, classes, isDesktop }) => {
   }, []);
 
   return (
-    <a
-      href={url || undefined}
-      className={`overflow-hidden rounded-3xl snap-start link ${additionalClasses}`}
-      target="_blank"
-      rel="noreferrer"
+    <div
+      className={`overflow-hidden rounded-3xl snap-start ${additionalClasses}`}
       style={{
         maxWidth: isDesktop ? "calc(100vw - 2rem)" : "calc(100vw - 4rem)",
         flex: "1 0 auto",
@@ -44,7 +52,7 @@ const ProjectTile = ({ project, classes, isDesktop }) => {
     >
       <div
         ref={projectCard}
-        className={`${styles.projectTile} rounded-3xl relative p-6 flex flex-col justify-between max-w-full`}
+        className={`${styles.projectTile} rounded-3xl relative p-6 sm:p-8 flex flex-col justify-between max-w-full gap-4`}
         style={{
           background: `linear-gradient(90deg, ${gradient[0]} 0%, ${gradient[1]} 100%)`,
         }}
@@ -52,57 +60,107 @@ const ProjectTile = ({ project, classes, isDesktop }) => {
         <Image
           src="/project-bg.svg"
           alt=""
-          className="absolute w-full h-full top-0 left-0 opacity-20 rounded-3xl"
+          className="absolute w-full h-full top-0 left-0 opacity-20 rounded-3xl pointer-events-none"
           fill
         />
-        <Image
-          src={image}
-          alt={name}
-          placeholder="blur"
-          fill
-          className={styles.projectImage}
-          style={{ aspectRatio: `${image.width} / ${image.height}` }}
-        />
-        {!isDesktop && (
-          <div
-            className="absolute bottom-0 left-0 w-full h-20"
+        {image && (
+          <Image
+            src={image}
+            alt={name}
+            fill
+            className={`${styles.projectImage} pointer-events-none`}
             style={{
-              background: `linear-gradient(0deg, ${gradient[0]} 10%, rgba(0,0,0,0) 100%)`,
+              aspectRatio: `${image.width || 600} / ${image.height || 400}`,
             }}
           />
         )}
-        <h3
-          className="font-medium text-2xl sm:text-3xl z-10 pl-2 pt-2 transform-gpu"
+        <div
+          className="absolute inset-0 rounded-3xl pointer-events-none"
+          style={{
+            background:
+              "linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.65) 100%)",
+          }}
+        />
+
+        <div
+          className="z-10 flex flex-col gap-3 transform-gpu"
           style={{ transform: "translateZ(3rem)" }}
         >
-          {name}
-        </h3>
-        <div
-          className={`
-            ${styles.techIcons} w-1/2 h-full absolute left-24 top-0 sm:flex items-center hidden
-          `}
-        >
-          <div className="flex flex-col pb-8">
-            {tech.map((el, i) => (
-              <Image
-                className={`${i % 2 === 0 && "ml-16"} mb-4`}
-                src={`/projects/tech/${el}.svg`}
-                alt={el}
-                height={45}
-                width={45}
-                key={el}
-              />
-            ))}
-          </div>
+          <h3 className="font-medium text-2xl sm:text-3xl text-white leading-snug pr-4">
+            {name}
+          </h3>
+          {metrics && metrics.length > 0 && (
+            <div className="flex flex-wrap gap-2">
+              {metrics.map((metric) => (
+                <span
+                  key={metric}
+                  className="font-mono text-xs sm:text-sm text-white bg-black/40 border border-white/25 rounded-full px-3 py-1"
+                >
+                  {metric}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
-        <p
-          className="text-lg z-10 tracking-wide font-medium text-white transform-gpu"
+
+        <div
+          className="z-10 flex flex-col gap-4 transform-gpu"
           style={{ transform: "translateZ(0.8rem)" }}
         >
-          {description}
-        </p>
+          <p className="text-sm sm:text-base tracking-wide font-medium text-white/95 leading-relaxed">
+            {description}
+          </p>
+
+          <div className="flex flex-wrap gap-1.5">
+            {tech.map((item) => (
+              <span
+                key={item}
+                className="font-mono text-xs text-gray-light-1 bg-black/35 border border-white/15 rounded-md px-2.5 py-1"
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 pt-1">
+            {githubUrl && (
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="link inline-flex items-center gap-2 font-mono text-xs sm:text-sm text-white bg-black/50 hover:bg-black/75 border border-white/30 rounded-lg px-4 py-2 transition-colors duration-200"
+              >
+                <span className="w-4 h-4 flex items-center justify-center [&>svg]:w-4 [&>svg]:h-4">
+                  <Icon name="github" />
+                </span>
+                <span>GitHub</span>
+              </a>
+            )}
+            {liveUrl && (
+              <a
+                href={liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="link inline-flex items-center gap-2 font-mono text-xs sm:text-sm text-white bg-indigo-dark/80 hover:bg-indigo-dark border border-indigo-light/50 rounded-lg px-4 py-2 transition-colors duration-200"
+              >
+                <span className="w-4 h-4 flex items-center justify-center [&>svg]:w-4 [&>svg]:h-4">
+                  <Icon name="external" />
+                </span>
+                <span>Live Demo</span>
+              </a>
+            )}
+            {researchUrl && (
+              <a
+                href={researchUrl}
+                className="link inline-flex items-center gap-2 font-mono text-xs sm:text-sm text-white bg-indigo-dark/80 hover:bg-indigo-dark border border-indigo-light/50 rounded-lg px-4 py-2 transition-colors duration-200"
+              >
+                <span>Research Publication</span>
+              </a>
+            )}
+          </div>
+        </div>
       </div>
-    </a>
+    </div>
   );
 };
 
